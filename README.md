@@ -12,6 +12,8 @@ Install:
 brew install --cask zyishai/tap/bigfoot
 ```
 
+If Bigfoot is already in your Applications folder, add `--adopt` to let Homebrew update it from now on.
+
 Update:
 
 ```bash
