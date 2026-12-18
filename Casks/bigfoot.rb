@@ -1,6 +1,6 @@
 cask "bigfoot" do
-  version "1.1"
-  sha256 "9fb01dd4c8a611d0989a8fa6e37d87dcb31c1c1f5ecc88b7b5b5f44bb8709b30"
+  version "1.2"
+  sha256 "213e8f89c293efd4d3252ec805c7cf354177e104d16da70860e0e487850825f4"
 
   url "https://github.com/zyishai/bigfoot/releases/download/v#{version}/Bigfoot.zip"
   name "Bigfoot"
